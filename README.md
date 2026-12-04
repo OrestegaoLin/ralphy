@@ -471,3 +471,17 @@ AI coding assistants can reference:
 ## License
 
 MIT
+
+
+## Project Stats
+
+![Stars](https://img.shields.io/github/stars/OrestegaoLin/ralphy?style=social)
+![Forks](https://img.shields.io/github/forks/OrestegaoLin/ralphy?style=social)
+![Contributors](https://img.shields.io/github/contributors/OrestegaoLin/ralphy)
+![Issues](https://img.shields.io/github/issues/OrestegaoLin/ralphy)
+![PRs](https://img.shields.io/github/issues-pr/OrestegaoLin/ralphy)
+
+![Build Status](https://img.shields.io/github/actions/workflow/status/OrestegaoLin/ralphy/ci.yml/main)
+![Coverage](https://img.shields.io/codecov/c/github/OrestegaoLin/ralphy/main)
+![Last Commit](https://img.shields.io/github/last-commit/OrestegaoLin/ralphy)
+![License](https://img.shields.io/github/license/OrestegaoLin/ralphy)
